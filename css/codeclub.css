@@ -1,0 +1,45 @@
+       body{background-color: greenyellow;}
+        #wrapper{max-width: 1000px; min-width: 300px; margin: 20px auto; border: 5px dotted red; background-color: lightgreen; padding: 20px; overflow: hidden; box-sizing: border-box;}
+
+header img{float: left; max-height: 3rem;}
+
+header nav{width: 30%;float: right; }
+
+header nav a {margin:0 8px; color:black; font-weight: bold;}
+#styling{width: 80%; margin: 20px; border: 2px solid black; border-radius: 15px; background-color: lightblue; color: black; color: black; margin: 20px;}
+
+header::after{content:""; display: block; clear: both;}
+
+.subject{min-height: 400px; width: 31%; border: 1px solid transparent; padding:20px; border-radius: 15px; text-align: center; float: left; margin: 1%; box-sizing: border-box; min-height: 400px;}
+.scratch{background-color: orange;}
+.web{background-color: peru;}
+.python{background-color: lightblue;}
+
+.subject img{width: 80%; height: auto; border-radius: 10px;}
+
+.button{display: inline-block; background-color: lightgray; color: black; padding: 10px 20px; border-radius: 8px; border: 2px solid black; margin-top: 10px;}
+
+
+
+.scratch{width: 30%; float: left; border-radius: 15px; padding: 20px; min-height: 400px; box-sizing: border-box; margin-right: 3.3%;}
+.scratch img{width: 80%; height: auto; border-radius: 10px; display: block; margin: 0 auto 15px;}
+
+.Sone{background-color: orange ;}
+.Stwo{background-color: peru ;}
+.Sthree{background-color: lightblue;}
+
+.python1{background-color: orange;}
+.python2{background-color: lightblue;}
+
+.web1{background-color: orange;}
+.web2{background-color: lightblue;}
+
+#wrapper::after{content: ""; display:block; clear: both;}
+
+.py{width: 30%; float: left; border-radius: 15px; padding: 20px; min-height: 400px; box-sizing: border-box; margin-right: 4%;}
+.py img{width: 80%; height: auto; border-radius: 10px; display: block; margin: 0 auto 15px;}
+
+.web{width: 30%; float: left; border-radius: 15px; padding: 20px; min-height: 400px; box-sizing: border-box; margin: 4%;}
+.web img{width: 80%; height: auto; border-radius: 10px; display: block; margin: 0 auto 15px;}
+
+
